@@ -1,0 +1,26 @@
+.hero {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 90vh;
+  background-image: url('/assets/images/hero-section.webp');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+h1 {
+  color: #fff;
+  font-weight: 500;
+  font-size: 76px;
+  line-height: 78px;
+  letter-spacing: -7%;
+}
+
+h1 .accent {
+  color: #FFF62D;
+}
+
+.text-button {
+  display: flex;
+  flex-direction: column;
+}

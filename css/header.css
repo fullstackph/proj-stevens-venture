@@ -1,0 +1,32 @@
+#header-wrapper {
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: -webkit-fill-available;
+  padding: 28px 40px;
+}
+
+#header .header-menu-wrapper li {
+  list-style-type: none;
+  color: #fff;
+  font-size: 14px;
+  line-height: 14px;
+  font-weight: 400;
+  transition: all ease-in-out.3s;
+  cursor: pointer;
+}
+#header .header-menu-wrapper li:hover a {
+  color: var(--secondary-color);
+  transition: all ease-in-out.3s;
+}
+
+#header .header-menu-wrapper .parent-list {
+  display: flex;
+  flex-direction: row;
+  gap: 52px;
+}
+
+#header .button-group {
+  gap: 8px;
+}
