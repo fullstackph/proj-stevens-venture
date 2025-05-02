@@ -2,7 +2,15 @@
   --primary-color: #fff;
   --secondary-color: #FFF62D;
   --text-color: #000;
+  --card-subheading-color: #ffffffB3;
   --accent-color: #ffffff1a;
+  --rent-color: #FF9C4B;
+  --rent-bg-color: #FFA93F33;
+  --sta-color: #C7BEFF;
+  --sta-bg-color: #492DFF33;
+  --tech-color: #57DDFF;
+  --tech-bg-color: #73C2FF33;
+  --auto-bg-color: #FFF62D33;
 }
 
 body {
@@ -13,7 +21,7 @@ body {
 }
 
 button.btn {
-  padding: 10px 32px;
+  padding: 10px 30px;
   border-radius: 30px;
   font-size: 14px;
   font-family: "Golos Text", sans-serif;

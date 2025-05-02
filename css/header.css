@@ -4,7 +4,13 @@
   flex-direction: row;
   justify-content: space-between;
   width: -webkit-fill-available;
-  padding: 28px 40px;
+  padding: 20px 32px;
+}
+
+#header-wrapper .header-logo-wrapper img {
+  /* width: 260px; */
+  margin-top: 11px;
+  margin-left: 10px;
 }
 
 #header .header-menu-wrapper li {
@@ -28,5 +34,6 @@
 }
 
 #header .button-group {
-  gap: 8px;
+  display: flex;
+  gap: 14px;
 }
