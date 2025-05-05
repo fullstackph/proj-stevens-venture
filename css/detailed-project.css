@@ -1,0 +1,135 @@
+.hero {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    height: 88vh;
+    background-image: url('/assets/images/pd-hero-image.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  
+  .hero .content-wrapper {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    width: 89%;
+    padding-bottom: 39px;
+    margin: 0 auto;
+  }
+  
+  .hero .text-wrapper {
+    width: 46%;
+  }
+  
+  h1 {
+    margin: 0 0 40px 0;
+    color: #fff;
+    font-weight: 500;
+    font-size: 76px;
+    line-height: 82px;
+    letter-spacing: -5px;
+  }
+  
+  h1 .accent {
+    display: block;
+    color: #FFF62D;
+  }
+  
+  .hero .text-button {
+    display: flex;
+    flex-direction: column;
+    width: 46.5%;
+    padding-bottom: 41px;
+  }
+  
+  .hero .text-button .text {
+    margin-bottom: 25px;
+    color: #fff;
+    font-size: 20px;
+    line-height: 32px;
+  }
+  
+  .hero .text-button .button-group {
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+  }
+  
+  .hero .text-button button,
+  button.icon {
+    display: flex;
+    align-items: center;
+    padding: 14px 48px;
+  }
+
+  .project .content-wrapper {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-left: 5rem;
+  }
+
+  h2 .accent {
+    display: block;
+  }
+
+  .title {
+    font-size: 36px;
+    font-weight: 500;
+    letter-spacing: -.9px;
+    line-height: 40px;
+  }
+
+  .project-list ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: -7px;
+  }
+
+  .project-link {
+    position: relative;
+  }
+
+  .project-list {
+    width: 327px;
+  }
+
+  .project-link {
+    height: 64px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: -0.3px;
+    color: #000;
+    opacity: .6;
+    text-decoration: none;
+    transition: .3s all;
+  }
+
+  .project-link::before {
+    content: '';
+    position: absolute;
+    right: 0;
+    width: 24px;
+    height: 24px;
+    background-image: url('../assets/images/circle-arrow-right.svg');
+    background-repeat: no-repeat;
+  }
+
+  .project-link.active,
+  .project-link:hover,
+  .project-link:active {
+    opacity: 1;
+  }
+
+  .project-item {
+    border-bottom: 1px solid;
+  }
+
+  h3 .accent {
+    opacity: .4;
+  }
