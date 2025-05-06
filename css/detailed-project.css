@@ -49,7 +49,7 @@
     line-height: 32px;
   }
   
-  .hero .text-button .button-group {
+  .hero .text-button .button-group-wrapper {
     display: flex;
     flex-direction: row;
     gap: 7px;
