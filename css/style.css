@@ -1,0 +1,65 @@
+:root {
+  --primary-color: #fff;
+  --secondary-color: #FFF62D;
+  --text-color: #000;
+  --card-subheading-color: #ffffffB3;
+  --accent-color: #ffffff1a;
+  --rent-color: #FF9C4B;
+  --rent-bg-color: #FFA93F33;
+  --sta-color: #C7BEFF;
+  --sta-bg-color: #492DFF33;
+  --tech-color: #57DDFF;
+  --tech-bg-color: #73C2FF33;
+  --auto-bg-color: #FFF62D33;
+}
+
+body {
+  font-family: "Golos Text", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+button.btn {
+  padding: 10px 30px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-family: "Golos Text", sans-serif;
+  line-height: 20px;
+}
+
+/* .btn.gray {
+  background-color: #ffffff1a;
+  backdrop-filter: blur(20px); 
+  border: none;
+  color: var(--primary-color);
+} */
+
+.btn.gray {
+  background-color: var(--accent-color);
+  backdrop-filter: blur(20px); 
+  border: solid 1px transparent;
+  color: var(--primary-color);
+  transition: all ease-in-out.3s;
+}
+
+.btn.gray:hover {
+  background-color: var(--accent-color);
+  border: solid 1px var(--secondary-color);
+  color: var(--secondary-color);
+  transition: all ease-in-out.3s;
+}
+
+.btn.accent {
+  background-color: var(--secondary-color);
+  border: solid 1px transparent;
+  color: var(--text-color);
+  transition: all ease-in-out.3s;
+}
+
+.btn.accent:hover {
+  backdrop-filter: blur(20px); 
+  border: solid 1px var(--text-color);
+  color: var(--text-color);
+  transition: all ease-in-out.3s;
+}

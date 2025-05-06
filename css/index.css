@@ -1,0 +1,299 @@
+.hero {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 94.6vh;
+  background-image: url('/assets/images/hero-section.webp');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.hero .content-wrapper {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  width: 89%;
+  padding-bottom: 39px;
+  margin: 0 auto;
+}
+
+.hero .text-wrapper {
+  width: 46%;
+}
+
+h1 {
+  margin: 0 0 40px 0;
+  color: #fff;
+  font-weight: 500;
+  font-size: 76px;
+  line-height: 78px;
+  letter-spacing: -5px;
+}
+
+h1 .accent {
+  color: #FFF62D;
+}
+
+.hero .text-button {
+  display: flex;
+  flex-direction: column;
+  width: 46.5%;
+  padding-bottom: 41px;
+}
+
+.hero .text-button .text {
+  margin-bottom: 25px;
+  color: #fff;
+  font-size: 20px;
+  line-height: 32px;
+}
+
+.hero .text-button .button-group {
+  display: flex;
+  flex-direction: row;
+  gap: 7px;
+}
+
+.hero .text-button button,
+button.icon {
+  display: flex;
+  align-items: center;
+  padding: 14px 48px;
+}
+
+.two-column {
+  display: flex;
+  flex-direction: row;
+}
+
+.two-column .text-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 152px;
+  width: 36.5%;
+  padding: 80px 120px 80px 80px;
+}
+
+.two-column .text-wrapper h2,
+.global-companies h2,
+.operate-successfully h2,
+.careers h2 {
+  margin: 0;
+  padding-bottom: 32px;
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 60px;
+  letter-spacing: -2.2px;
+}
+
+.two-column .text-wrapper h2 span,
+.global-companies h2 span,
+.operate-successfully h2 span {
+  color: #00000066;
+}
+
+.two-column .text-wrapper p,
+.operate-successfully p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.two-column .text-wrapper p:first-child {
+  margin-bottom: 24px;
+}
+
+.two-column .image-wrapper.automotive {
+  width: 50%;
+  background-image: url('/assets/images/automotive-retail.webp');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.two-column .image-wrapper.philanthropic {
+  width: 50%;
+  background-image: url('/assets/images/stevens-philanthropic.webp');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.two-column .image-wrapper.companies {
+  width: 50%;
+  background-image: url('/assets/images/stevens-global-companies.webp');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.global-companies {
+  padding: 140px 40px;
+  background-color: #E0EAEF;
+}
+
+.global-companies h2 {
+  width: 510px;
+  margin: auto;
+  text-align: center;
+}
+
+.operate-successfully {
+  padding: 140px 40px;
+  background-color: #E0EAEF;
+}
+
+.operate-successfully h2 {
+  width: 625px;
+  margin: auto;
+  text-align: center;
+}
+
+.operate-successfully p {
+  width: 750px;
+  margin: auto;
+  text-align: center;
+}
+
+.careers {
+  padding: 140px 40px;
+  background-color: #E0EAEF;
+}
+
+.careers h2 {
+  text-align: center;
+}
+
+/* CARD STYLES --START*/
+#categories {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 39px;
+}
+#categories .cat {
+  padding: 14px 32px;
+  font-size: 14px;
+  line-height: 14px;
+  border: solid 1px #0000001A;
+  border-radius: 12px;
+}
+
+#categories .cat:hover {
+  transition: all ease .3s;
+  border: solid 1px #000;
+}
+
+#cards {
+  display: grid;
+  grid-template-columns: repeat(3, 440px);
+  justify-items: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto 60px;
+}
+
+.card {
+  position: relative;
+  width: fit-content;
+  display: flex;
+  overflow: hidden;
+}
+
+.card-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: calc(440px - 64px);
+  height: calc(440px - 64px);
+  opacity: 0;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(25px);
+  border-radius: 16px;
+  text-align: center;
+  transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+}
+
+.card:hover .card-content {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+}
+
+.card .top-content {
+  padding: 50px 40px 0;
+}
+
+.card .logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.category {
+  width: fit-content;
+  padding: 4px 12px;
+  margin: auto;
+  font-size: 12px;
+  line-height: 16px;
+  border-radius: 30px;
+  backdrop-filter: blur(25px);
+}
+
+.category.rent {
+  color: var(--rent-color);
+  background: var(--rent-bg-color);
+}
+
+.category.sta {
+  color: var(--sta-color);
+  background: var(--sta-bg-color);
+}
+
+.category.tech {
+  color: var(--tech-color);
+  background: var(--tech-bg-color);
+}
+
+.category.auto {
+  color: var(--secondary-color);
+  background: var(--auto-bg-color);
+}
+
+.card .category:not(:last-child) {
+  margin-bottom: 4px;
+}
+
+.card .category:last-child {
+  margin-bottom: 10px;
+}
+
+.card-content .heading {
+  margin: 0;
+  color: var(--primary-color);
+  font-size: 36px;
+  line-height: 40px;
+}
+
+.card-content .subheading {
+  color: var(--card-subheading-color);
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.card-content .details {
+  width: fit-content;
+  padding: 14px 32px;
+  margin: 0 auto 50px;
+  color: var(--text-color);
+  font-size: 14px;
+  line-height: 14px;
+  background-color: var(--secondary-color);
+  border-radius: 12px;
+  text-decoration: none;
+}
+/* CARD STYLES --END*/
