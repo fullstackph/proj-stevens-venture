@@ -4,6 +4,7 @@
   --text-color: #000;
   --card-subheading-color: #ffffffB3;
   --accent-color: #ffffff1a;
+  --link-hover-color: #ffffff66;
   --rent-color: #FF9C4B;
   --rent-bg-color: #FFA93F33;
   --sta-color: #C7BEFF;
@@ -11,6 +12,7 @@
   --tech-color: #57DDFF;
   --tech-bg-color: #73C2FF33;
   --auto-bg-color: #FFF62D33;
+  --dark-gray: #1A1D1E;
 }
 
 body {
@@ -20,33 +22,39 @@ body {
   background-color: #f4f4f4;
 }
 
-button.btn {
+a.btn {
   padding: 10px 30px;
-  border-radius: 30px;
+  border-radius: 12px;
   font-size: 14px;
   font-family: "Golos Text", sans-serif;
   line-height: 20px;
+  text-decoration: none;
 }
 
-/* .btn.gray {
-  background-color: #ffffff1a;
-  backdrop-filter: blur(20px); 
-  border: none;
-  color: var(--primary-color);
-} */
+a.icon {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 48px;
+}
+
+a.icon:hover svg path {
+  stroke: #000;
+  transition: all ease-in-out.3s;
+}
 
 .btn.gray {
   background-color: var(--accent-color);
-  backdrop-filter: blur(20px); 
+  backdrop-filter: blur(15px); 
   border: solid 1px transparent;
   color: var(--primary-color);
   transition: all ease-in-out.3s;
 }
 
 .btn.gray:hover {
-  background-color: var(--accent-color);
-  border: solid 1px var(--secondary-color);
-  color: var(--secondary-color);
+  background-color: var(--primary-color);
+  border: solid 1px transparent;
+  color: var(--text-color);
   transition: all ease-in-out.3s;
 }
 
@@ -58,8 +66,9 @@ button.btn {
 }
 
 .btn.accent:hover {
+  background-color: var(--primary-color);
+  border: solid 1px transparent;
   backdrop-filter: blur(20px); 
-  border: solid 1px var(--text-color);
   color: var(--text-color);
   transition: all ease-in-out.3s;
 }
