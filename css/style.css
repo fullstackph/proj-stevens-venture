@@ -15,6 +15,10 @@
   --dark-gray: #1A1D1E;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Golos Text", sans-serif;
   margin: 0;
