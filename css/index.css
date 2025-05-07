@@ -8,6 +8,16 @@
   background-repeat: no-repeat;
 }
 
+.hero.automotive-retail {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 94.6vh;
+  background-image: url('/assets/images/automotive-retail-full.webp');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
 .hero .content-wrapper {
   display: flex;
   align-items: flex-end;
