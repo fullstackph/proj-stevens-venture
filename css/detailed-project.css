@@ -167,6 +167,11 @@ h3 .accent {
     padding-left: 30px;
     padding-right: 30px;
     padding-top: 4.7rem;
+  
+  .hero .text-button .button-group-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
   }
 
   .project-content-wrapper__image img:first-child {

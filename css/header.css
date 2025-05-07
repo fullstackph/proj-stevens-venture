@@ -1,19 +1,21 @@
 #header-wrapper {
   position: absolute;
   display: flex;
+  align-items: center;
   flex-direction: row;
   justify-content: space-between;
   width: -webkit-fill-available;
   padding: 20px 32px;
 }
 
-#header-wrapper .header-logo-wrapper img {
-  /* width: 260px; */
+header .header-logo-wrapper img {
   margin-top: 11px;
   margin-left: 10px;
 }
 
-#header .header-menu-wrapper li {
+header .header-menu-wrapper li {
+  display: flex;
+  align-items: center;
   list-style-type: none;
   color: #fff;
   font-size: 14px;
@@ -22,18 +24,56 @@
   transition: all ease-in-out.3s;
   cursor: pointer;
 }
-#header .header-menu-wrapper li:hover a {
-  color: var(--secondary-color);
+header .header-menu-wrapper li:not(.has-child):hover a,
+header .header-menu-wrapper li.has-child:hover>a {
+  color: var(--link-hover-color);
   transition: all ease-in-out.3s;
 }
 
-#header .header-menu-wrapper .parent-list {
+header .header-menu-wrapper .parent-list {
   display: flex;
   flex-direction: row;
   gap: 52px;
 }
 
-#header .button-group {
+.has-child {
+  position: relative;
+}
+
+.has-child a {
+  display: flex;
+  padding: 9px 0;
+  gap: 13px;
+}
+
+.child-list {
+  position: absolute;
+  top: 35px;
+  left: -32px;
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  padding: 24px 28px;
+  background: #6e97b4;
+  border-radius: 16px;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.3s ease-in-out;
+}
+
+.has-child:hover .child-list {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+header .button-group-wrapper {
   display: flex;
   gap: 14px;
+  height: 42px;
+}
+
+header .button-group-wrapper a {
+  max-height: 42px;
 }
