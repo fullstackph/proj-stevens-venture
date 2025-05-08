@@ -40,11 +40,23 @@ a.icon {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 14px 48px;
+  padding: 15px 46px;
 }
 
 a.icon:hover svg path {
   stroke: #000;
+  transition: all ease-in-out.3s;
+}
+
+.btn.transparent {
+  background-color: transparent;
+  border: solid 1px #00000033;
+  color: var(--text-color);
+  transition: all ease-in-out.3s;
+}
+
+.btn.transparent:hover {
+  border: solid 1px var(--text-color);
   transition: all ease-in-out.3s;
 }
 
@@ -61,6 +73,28 @@ a.icon:hover svg path {
   border: solid 1px transparent;
   color: var(--text-color);
   transition: all ease-in-out.3s;
+}
+
+.btn.black {
+  background-color: var(--text-color);
+  border: solid 1px transparent;
+  color: var(--primary-color);
+  transition: all ease-in-out.3s;
+}
+
+.btn.black:hover {
+  background-color: #34668a;
+  border: solid 1px #34668a;
+  color: var(--primary-color);
+  transition: all ease-in-out.3s;
+}
+
+.btn.black.icon svg path {
+  stroke: var(--card-subheading-color);
+}
+
+.btn.black.icon:hover svg path {
+  stroke: var(--card-subheading-color);
 }
 
 .btn.accent {

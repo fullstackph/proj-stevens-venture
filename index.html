@@ -13,10 +13,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div id="header"></div>
+  <header id="header"></header>
 
   <main>
-    <section class="hero">
+    <section id="hero" class="hero full-width-bg">
       <div class="content-wrapper">
         <div class="text-wrapper">
           <div class="heading">
@@ -41,7 +41,7 @@
       </div>
     </section>
 
-    <section class="hero automotive-retail">
+    <section class="automotive-retail full-width-bg">
       <div class="content-wrapper">
         <div class="text-wrapper">
           <div class="heading">
@@ -52,9 +52,9 @@
           <p class="text">Our fund focus on new, innovative models in the consumer internet and business services.</p>
           <div class="button-group-wrapper">
             <a class="btn gray icon">
-               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
-                <path d="M12.7 13.043H8.272C6.742 13.043 5.5 11.801 5.5 10.271C5.5 8.74102 6.742 7.49902 8.272 7.49902H14.365M13.0867 8.89359L14.4997 7.47159L13.0867 6.05859M12.7 19C17.2 19 19 17.2 19 12.7V7.3C19 2.8 17.2 1 12.7 1H7.3C2.8 1 1 2.8 1 7.3V12.7C1 17.2 2.8 19 7.3 19H12.7Z" stroke="white" stroke-opacity="0.6" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+                <path d="M7.5 11H13.5M11.5 14L14.5 11L11.5 8M11 21C5.47715 21 1 16.5228 1 11C1 5.47715 5.47715 1 11 1C16.5228 1 21 5.47715 21 11C21 16.5228 16.5228 21 11 21Z" stroke="white" stroke-opacity="0.6" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
               Go on Website
             </a>
           </div>
@@ -63,94 +63,96 @@
     </section>
 
     <section class="global-companies">
-      <h2>
-        <span>Welcome to</span>
-        Stevens Global Companies
-      </h2>
+      <div class="content-wrapper column">
+        <h2>
+          <span>Welcome to</span>
+          Stevens Global Companies
+        </h2>
 
-      <div id="categories">
-        <button class="cat cat-all">All Companies</button>
-        <button class="cat cat-tech">Technology&Marketing</button>
-        <button class="cat cat-auto">Automotive Retail</button>
-        <button class="cat cat-inv">Investors</button>
-        <button class="cat cat-rent">Rental Properties</button>
-        <button class="cat cat-sta">Short Term Accomodations</button>
-        <button class="cat cat-film">Film</button>
-      </div>
-
-      <div id="cards">
-        <div class="card card-rent card-sta">
-          <img src="/assets/images/card-assets/miami-bg.png">
-          <img class="logo" src="/assets/images/card-assets/miami-logo.svg">
-          <div class="card-content">
-            <div class="top-content">
-              <p class="category rent">Rental Properties</p>
-              <p class="category sta">Short Term Accomodation</p>
-              <h3 class="heading">Miami, FL</h3>
-              <p class="subheading">Miami is a vibrant coastal city known for its stunning beaches, dynamic nightlife, and diverse cultural scene.</p>
-            </div>
-            
-            <a href="" class="details">Details</a>
-          </div>
+        <div id="categories">
+          <button class="cat cat-all">All Companies</button>
+          <button class="cat cat-tech">Technology&Marketing</button>
+          <button class="cat cat-auto">Automotive Retail</button>
+          <button class="cat cat-inv">Investors</button>
+          <button class="cat cat-rent">Rental Properties</button>
+          <button class="cat cat-sta">Short Term Accomodations</button>
+          <button class="cat cat-film">Film</button>
         </div>
 
-        <div class="card card-tech">
-          <img src="/assets/images/card-assets/yodle-bg.png">
-          <img class="logo" src="/assets/images/card-assets/yodle-logo.svg">
-          <div class="card-content">
-            <div class="top-content">
-              <p class="category tech">Technology&Marketing</p>
-              <h3 class="heading">Yodle</h3>
-              <p class="subheading">Simply put, we create digital solutions that help businesses thrive. We build results-driven marketing solutions to grow your business.</p>
+        <div id="cards">
+          <div class="card card-rent card-sta">
+            <img src="/assets/images/card-assets/miami-bg.png">
+            <img class="logo" src="/assets/images/card-assets/miami-logo.svg">
+            <div class="card-content">
+              <div class="top-content">
+                <p class="category rent">Rental Properties</p>
+                <p class="category sta">Short Term Accomodation</p>
+                <h3 class="heading">Miami, FL</h3>
+                <p class="subheading">Miami is a vibrant coastal city known for its stunning beaches, dynamic nightlife, and diverse cultural scene.</p>
+              </div>
+              
+              <a href="" class="details">Details</a>
             </div>
-            <a href="" class="details">Details</a>
           </div>
-        </div>
 
-        <div class="card card-auto">
-          <img src="/assets/images/card-assets/lincoln-bg.png">
-          <img class="logo" src="/assets/images/card-assets/lincoln-logo.svg">
-          <div class="card-content">
-            <div class="top-content">
-              <p class="category auto">Automotive Retail</p>
-              <h3 class="heading">Lincoln of Milford</h3>
-              <p class="subheading">When you're looking for exceptional new and pre-owned vehicles at the lowest prices around, Lincoln of Milford is the place to go. We have devoted ourselves to helping and serving our customers. </p>
+          <div class="card card-tech">
+            <img src="/assets/images/card-assets/yodle-bg.png">
+            <img class="logo" src="/assets/images/card-assets/yodle-logo.svg">
+            <div class="card-content">
+              <div class="top-content">
+                <p class="category tech">Technology&Marketing</p>
+                <h3 class="heading">Yodle</h3>
+                <p class="subheading">Simply put, we create digital solutions that help businesses thrive. We build results-driven marketing solutions to grow your business.</p>
+              </div>
+              <a href="" class="details">Details</a>
             </div>
-            <a href="" class="details">Details</a>
           </div>
+
+          <div class="card card-auto">
+            <img src="/assets/images/card-assets/lincoln-bg.png">
+            <img class="logo" src="/assets/images/card-assets/lincoln-logo.svg">
+            <div class="card-content">
+              <div class="top-content">
+                <p class="category auto">Automotive Retail</p>
+                <h3 class="heading">Lincoln of Milford</h3>
+                <p class="subheading">When you're looking for exceptional new and pre-owned vehicles at the lowest prices around, Lincoln of Milford is the place to go. We have devoted ourselves to helping and serving our customers. </p>
+              </div>
+              <a href="" class="details">Details</a>
+            </div>
+          </div>
+
+
+          <!-- <div class="card card-tech">Item 2</div>
+          <div class="card card-auto">Item 3</div>
+          <div class="card card-inv">Item 4</div>
+          <div class="card card-rent">Item 5</div>
+          <div class="card card-sta">Item 6</div>
+          <div class="card card-film">Item 7</div> -->
+
         </div>
-
-
-        <!-- <div class="card card-tech">Item 2</div>
-        <div class="card card-auto">Item 3</div>
-        <div class="card card-inv">Item 4</div>
-        <div class="card card-rent">Item 5</div>
-        <div class="card card-sta">Item 6</div>
-        <div class="card card-film">Item 7</div> -->
-
-      </div>
         <script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
-      
+      </div> 
     </section>
 
-    <section class="two-column">
-      <div class="text-wrapper">
-        <div class="top-text">
-          <h2>
-            <span>Stevens Philanthropic</span>
-            Foundation
-          </h2>
-          <a class="btn accent icon">
-            <img src="/assets/images/arrow-right.png">
-            Go on Website
-          </a>
+    <section class="philantrophic-foundation full-width-bg">
+      <div class="content-wrapper">
+        <div class="text-wrapper">
+          <div class="heading">
+            <h1>Stevens Philanthropic <span class="accent">Foundation</span></h1>
+          </div>
         </div>
-
-        <div class="bottom-text">
-          <p>Founded by Nathaniel Stevens, The Stevens Foundation allows the pair's diverse philanthropic and charitable interests to converge under one umbrella. The Foundation's initiatives span a wide range of combined interests and create a platform via which to channel their collective passion and knowledge towards supporting meaningful projects.</p>
-        </div>
+        <div class="text-button">
+          <p class="text">The Stevens Foundation allows the pair's diverse philanthropic and charitable interests to converge under one umbrella.</p>
+          <div class="button-group-wrapper">
+            <a class="btn gray icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+                <path d="M7.5 11H13.5M11.5 14L14.5 11L11.5 8M11 21C5.47715 21 1 16.5228 1 11C1 5.47715 5.47715 1 11 1C16.5228 1 21 5.47715 21 11C21 16.5228 16.5228 21 11 21Z" stroke="white" stroke-opacity="0.6" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Go on Website
+            </a>
+          </div>
+        </div>        
       </div>
-      <div class="image-wrapper philanthropic"></div>
     </section>
 
     <section class="operate-successfully">
@@ -161,27 +163,41 @@
       <p>
         Stevens Ventures is a venture capital and investment firm based in Milford, CT. Our primary focus is on early-stage companies that provide innovative solutions to everyday problems faced by consumers and or businesses.
       </p>
+      <div class="button-group-wrapper">
+        <a class="btn transparent icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M12.7 13.043H8.272C6.742 13.043 5.5 11.801 5.5 10.271C5.5 8.74102 6.742 7.49902 8.272 7.49902H14.365M13.0867 8.89359L14.4997 7.47159L13.0867 6.05859M12.7 19C17.2 19 19 17.2 19 12.7V7.3C19 2.8 17.2 1 12.7 1H7.3C2.8 1 1 2.8 1 7.3V12.7C1 17.2 2.8 19 7.3 19H12.7Z" stroke="#000" stroke-opacity="0.6" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          Apply
+        </a>
+        <a class="btn black icon">
+          <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5.5 9H2M5.5 15H4M5.5 12H3M6.13574 5.63581C8.70972 3.06183 12.5808 2.29183 15.9439 3.68486C19.3069 5.07789 21.4997 8.35961 21.4997 11.9998C21.4997 15.6399 19.3069 18.9217 15.9439 20.3147C12.5808 21.7077 8.70972 20.9377 6.13574 18.3637M12.5 7.5V8.5M12.5 8.5C13.464 8.43957 14.3542 9.01661 14.6927 9.92122M12.5 8.5C11.3807 8.3938 10.3814 9.20114 10.25 10.3178C10.25 11.0343 10.7558 11.6513 11.4584 11.7918L13.5416 12.2084C14.2442 12.349 14.75 12.9659 14.75 13.6824C14.6186 14.7991 13.6193 15.6062 12.5 15.5M12.5 16.5V15.5M12.5 15.5C11.536 15.5604 10.6458 14.9836 10.3073 14.079" stroke="white" stroke-opacity="0.6" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Invest
+        </a>
+      </div>
     </section>
 
-
-    <section class="two-column">
-      <div class="text-wrapper">
-        <div class="top-text">
-          <h2>
-            <span>More About</span>
-            Stevens Global Companies
-          </h2>
-          <a class="btn accent icon">
-            <img src="/assets/images/chevron-right.png">
-            Read More
-          </a>
+    <section class="more-about full-width-bg">
+      <div class="content-wrapper">
+        <div class="text-wrapper">
+          <div class="heading">
+            <h1>More About <span class="accent">Stevens Global Companies</span></h1>
+          </div>
         </div>
-
-        <div class="bottom-text">
-          <p>We prefer investments that deal within our core area of expertise. More specifically, this includes online marketing services, financial services, consumer content and publishing, mobile applications, and SMB-focused SAAS models providing marketing, business operations, or technology capabilities.</p>
-        </div>
+        <div class="text-button">
+          <p class="text">We prefer investments that deal within our core area of expertise. More specifically, this includes online marketing services, financial services, consumer content and publishing, mobile applications, and SMB-focused SAAS models providing marketing, business operations, or technology capabilities.</p>
+          <div class="button-group-wrapper">
+            <a class="btn gray icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M8 15L11 12L8 9M13 15L16 12L13 9M12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22Z" stroke="white" stroke-opacity="0.6" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Read More
+            </a>
+          </div>
+        </div>        
       </div>
-      <div class="image-wrapper companies"></div>
     </section>
 
     <section class="careers">
