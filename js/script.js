@@ -22,8 +22,8 @@ $(document).ready(function () {
 
 
   // Detailed Page Sidebar Display Title when scrolling
-  const $title = $('.project-list .title');
-  const contentOffset = $('.project-content-wrapper').offset().top;
+  const $title = $('.js-inner-list .title');
+  const contentOffset = $('.js-inner-content-wrapper').offset().top;
 
   $(window).on('scroll', function () {
     if ($(window).scrollTop() > contentOffset - 100) {
@@ -34,8 +34,8 @@ $(document).ready(function () {
   });
 
   // Detailed Page - Update the active class when the link is click
-  $('.project-link').on('click', function () {
-  $('.project-item').removeClass('active');
+  $('.js-link .inner-link').on('click', function () {
+  $('.js-link .inner-item').removeClass('active');
   $(this).closest('li').addClass('active');
   });
 });
