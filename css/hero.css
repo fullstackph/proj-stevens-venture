@@ -3,9 +3,17 @@
   align-items: flex-end;
   justify-content: space-between;
   height: 90vh;
-  background-image: url('/assets/images/pd-hero-image.jpg');
+  background-color: black;
   background-size: cover;
   background-repeat: no-repeat;
+}
+
+.hero-inner-details {
+  background-image: url('/assets/images/pd-hero-image.jpg');
+}
+
+.hero-about-us {
+  background-image: url('/assets/images/about-us-hero.jpg');
 }
 
 .hero .content-wrapper {
