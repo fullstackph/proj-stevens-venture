@@ -173,3 +173,67 @@ footer #footer-bottom li:hover a {
     color: var(--link-hover-color);
     transition: all ease-in-out.3s;
 }
+
+@media (max-width: 991px) {
+    #footer-wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+}
+
+@media (max-width: 767px) {
+    #footer-wrapper {
+        padding: 70px 40px 0px 40px;
+    }
+
+    .logo-newsletter-wrapper {
+        align-items: center;
+    }
+
+    footer .newsletter-text {
+        text-align: center;
+    }
+
+    .footer-menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-title, 
+    footer .footer-menu-wrapper li {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .footer-list {
+        margin: 24px 0 60px 0;
+    }
+
+    #footer-bottom {
+        margin: 0 40px 20px 40px;
+    }
+}
+
+@media (max-width: 575px) {
+    #footer-wrapper {
+        padding: 70px 15px 0px 15px;
+    }
+
+    .logo-newsletter-wrapper {
+        width: 290px;
+    }
+
+    #footer-bottom {
+        flex-direction: column;
+    }
+
+    #footer-bottom ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    footer .rights-text {
+        text-align: center;
+    }
+}
