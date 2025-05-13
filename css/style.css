@@ -13,6 +13,9 @@
   --tech-bg-color: #73C2FF33;
   --auto-bg-color: #FFF62D33;
   --dark-gray: #1A1D1E;
+  --medium-blue: #6e97b4;
+  --light-blue: #e0eaef;
+  --dark-gray: #000000B3;
 }
 
 html {
@@ -46,6 +49,10 @@ a.icon {
 a.icon:hover svg path {
   stroke: #000;
   transition: all ease-in-out.3s;
+}
+
+.btn.border-less {
+  border: none !important;
 }
 
 .btn.transparent {
@@ -110,4 +117,10 @@ a.icon:hover svg path {
   backdrop-filter: blur(20px); 
   color: var(--text-color);
   transition: all ease-in-out.3s;
+}
+
+@media (max-width: 575px) {
+  a.icon {
+    padding: 15px 25px;
+  }
 }
