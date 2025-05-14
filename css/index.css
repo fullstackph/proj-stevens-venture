@@ -780,6 +780,7 @@ section h2 span {
 
   .map-block .map {
     margin-left: 0;
+    width: 100%;
   }
 
   section.global-companies .content-wrapper.column {
