@@ -1,24 +1,155 @@
 $(document).ready(function () {
-  var activeCat = "";
-  function filterGroup(group) {
-      if (activeCat != group) {
-          $("#cards div.card").filter("." + group).show();
-          $("#cards div.card").filter(":not(." + group + ")").hide();
-          activeCat = group;
-      }
+  // CARDS FILTER
+  let activeCat = "all";
+  let cardsPerBatch = 6;
+  let visibleCount = 0;
+  
+  function updateSeeMoreButton(filteredCards) {
+    if (visibleCount >= filteredCards.length) {
+      $("#see-more").hide();
+    } else {
+      $("#see-more").show();
+    }
   }
-
-  $(".cat-all").click(function () {
-      $("#cards div.card").show();
-      activeCat = "all";
+  
+  function showNextBatch(filteredCards) {
+    const toShow = filteredCards.slice(visibleCount, visibleCount + cardsPerBatch);
+    toShow.show();
+    visibleCount += toShow.length;
+    updateSeeMoreButton(filteredCards);
+  }
+  
+  function filterCards(categoryClass) {
+    let allCards = $("#cards .card");
+    let filteredCards = [];
+  
+    if (categoryClass === "all") {
+      allCards.hide();
+      filteredCards = allCards;
+    } else {
+      allCards.hide();
+      filteredCards = allCards.filter("." + categoryClass);
+    }
+  
+    visibleCount = 0;
+    showNextBatch(filteredCards);
+    activeCat = categoryClass;
+  }
+  
+  // Category button click handlers
+  $(".cat").click(function () {
+    const categoryMap = {
+      "cat-all": "all",
+      "cat-tech": "card-tech",
+      "cat-auto": "card-auto",
+      "cat-inv": "card-inv",
+      "cat-rent": "card-rent",
+      "cat-sta": "card-sta",
+      "cat-film": "card-film",
+    };
+  
+    const classList = $(this).attr("class").split(" ");
+    const matchedClass = classList.find(cls => categoryMap[cls]);
+    const selectedCategory = categoryMap[matchedClass];
+  
+    $(".cat").removeClass("active");
+    $(this).addClass("active");
+  
+    filterCards(selectedCategory);
   });
+  // CARDS FILTER
+  
+  // CARDS SEE MORE
+$("#see-more").click(function () {
+  const currentFiltered = activeCat === "all"
+    ? $("#cards .card")
+    : $("#cards .card." + activeCat);
 
-  $(".cat-tech").click(function () { filterGroup("card-tech"); });
-  $(".cat-auto").click(function () { filterGroup("card-auto"); });
-  $(".cat-inv").click(function () { filterGroup("card-inv"); });
-  $(".cat-rent").click(function () { filterGroup("card-rent"); });
-  $(".cat-sta").click(function () { filterGroup("card-sta"); });
-  $(".cat-film").click(function () { filterGroup("card-film"); });
+  showNextBatch(currentFiltered);
+});
+
+$(document).ready(function () {
+  $(".cat-all").addClass("active");
+  filterCards("all");
+});
+// CARDS SEE MORE
+
+
+  
+//JOB FILTER
+  const swiper = new Swiper(".swiper-container", {
+    slidesPerView: 2,
+    slidesPerColumn: 2,
+    centeredSlides: true,
+    spaceBetween: 30,
+    loop: true,
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+    breakpoints: {
+      992: {
+        slidesPerView: 2.6,
+        pagination: {
+          el: "",
+        },
+      },
+      767: {
+        slidesPerView: 1.2,
+        pagination: {
+          el: ".swiper-pagination",
+        },
+      },
+      320: {
+        slidesPerView: 1.1,
+        pagination: {
+          el: ".swiper-pagination",
+        },
+      },
+    },
+  });
+  
+  // JOB Category Filter
+  let activeJobCat = "";
+
+  function setActiveJobButton(selector) {
+    $(".cat").removeClass("active");
+    $(selector).addClass("active");
+  }
+  
+  function filterJobGroup(group, buttonSelector) {
+    if (activeJobCat !== group) {
+      $(".swiper-slide.job").hide();
+      $(".swiper-slide.job." + group).show();
+      swiper.update();
+      activeJobCat = group;
+      setActiveJobButton(buttonSelector);
+    }
+  }
+  
+  $(".cat-job-all").click(function () {
+    $(".swiper-slide.job").show();
+    swiper.update();
+    activeJobCat = "all";
+    setActiveJobButton(".cat-job-all");
+  });
+  $(".cat-job-mech").click(function () {
+    filterJobGroup("job-mech", ".cat-job-mech");
+  });
+  $(".cat-job-sales").click(function () {
+    filterJobGroup("job-sales", ".cat-job-sales");
+  });
+  $(".cat-job-accnt").click(function () {
+    filterJobGroup("job-accnt", ".cat-job-accnt");
+  });
+  $(".cat-job-marketers").click(function () {
+    filterJobGroup("job-marketers", ".cat-job-marketers");
+  });
+  
+  // Set default active state
+    setActiveJobButton(".cat-job-all");
+ //JOB FILTER
+
 
 
   // Detailed Page Sidebar Display Title when scrolling
@@ -33,96 +164,82 @@ $(document).ready(function () {
     }
   });
 
+
   // Detailed Page - Update the active class when the link is click
   $('.js-link .inner-link').on('click', function () {
   $('.js-link .inner-item').removeClass('active');
   $(this).closest('li').addClass('active');
   });
+
+  //header apply blur on click of burger
 });
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 document.addEventListener("DOMContentLoaded", function () {
-  const burger = document.getElementById('burger-toggle');
-  const menu = document.getElementById('mobile-menu');
+  // HEADER DROPDOWN ON MOBILE
+  const menuToggle = document.getElementById('dropHeader');
+  const main = document.querySelector('main');
+  const body = document.body;
 
-  // burger.addEventListener('click', () => {
-  //   menu.classList.toggle('open');
-  //   console.log('hey');
-  // });
+  let menuOpen = false;
 
-  $("#burger-toggle").click(function () {
-    $("#mobile-menu").addClass("open");
-    console.log("hey");
+  $(menuToggle).click(function () {
+    menuOpen = !menuOpen;
+    main.classList.toggle('blur', menuOpen);
+    body.classList.toggle('blur', menuOpen);
   });
+  // HEADER DROPDOWN ON MOBILE
 
 
-  let clickCount = 0;
-  $("#see-more").click(function () {
-    clickCount++;
-    if (clickCount === 1) {
-      $(".card.card-2").addClass("show");
-    } else if (clickCount === 2) {
-      $(".card.card-3").addClass("show");
-      $(this).hide();
-    }
-  });
-
-
-  const swiper = new Swiper(".swiper-container", {
+  // Article Swiper
+  const swiperArticle = new Swiper(".swiper-article-container", {
     slidesPerView: 2,
-    slidesPerColumn: 2,
-    centeredSlides: true,
     spaceBetween: 30,
-    loop: true,
-    navigation: {
-      nextEl: ".swiper-button-next",
-      prevEl: ".swiper-button-prev",
-    },
+    allowTouchMove: false,
     breakpoints: {
-      768: {
+      992: {
+        slidesPerView: 3,
+        pagination: {
+          el: "",
+        },
+      },
+      767: {
+        pagination: {
+          el: ".swiper-pagination",
+        },
         slidesPerView: 2,
+        allowTouchMove: true,
       },
       320: {
-        // navigation: none,
-        pagination: true,
+        pagination: {
+          el: ".swiper-pagination",
+        },
         slidesPerView: 1,
+        allowTouchMove: true,
       }
     }
   });
 
-  let activeJobCat = "";
-  function filterJobGroup(group) {
-    if (activeJobCat !== group) {
-      $(".swiper-slide.job").hide(); // hide all
-      $(".swiper-slide.job." + group).show(); // show filtered
-      swiper.update(); // Update Swiper layout
-      activeJobCat = group;
-    }
-  }
-
-  $(".cat-job-all").click(function () {
-    $(".swiper-slide.job").show();
-      swiper.update();
-      activeJobCat = "all";
-  });
-
-  $(".cat-job-mech").click(function () {
-    filterJobGroup("job-mech");
-  });
-
-  $(".cat-job-sales").click(function () {
-    filterJobGroup("job-sales");
-  });
-
-  $(".cat-job-accnt").click(function () {
-    filterJobGroup("job-accnt");
-  });
-
-  $(".cat-job-marketers").click(function () {
-    filterJobGroup("job-marketers");
-  });
-
+  // Truncate Career Texts
   function truncateText(selector, maxLength) {
     document.querySelectorAll(selector).forEach(el => {
       const text = el.textContent.trim();
@@ -152,11 +269,34 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 window.addEventListener('scroll', () => {
+  let lastScrollY = window.scrollY;
+  const header = document.getElementById("header");
+  
+  window.addEventListener("scroll", () => {
+    const currentScrollY = window.scrollY;
+  
+    if (currentScrollY > lastScrollY) {
+      // Scrolling down
+      header.style.transform = "translateY(-100px)";
+    } else if (currentScrollY < lastScrollY) {
+      // Scrolling up
+      header.style.transform = "translateY(0)";
+    }
+
+    if (currentScrollY > 0) {
+      header.classList.add("scrolled");
+    } else {
+      header.classList.remove("scrolled");
+    }
+  
+    lastScrollY = currentScrollY;
+  });
+  
+
   const windowHeight = window.innerHeight;
   const maxOffset = 220;
   const posMaxOffset = 30;
 
-  // Handle hero section - increasing from 0 to positive
   const hero = document.querySelector('.hero.full-width-bg');
   if (hero) {
     const rect = hero.getBoundingClientRect();
@@ -167,7 +307,6 @@ window.addEventListener('scroll', () => {
     }
   }
 
-  // Handle other sections - increasing from -280 towards 0
   const sections = document.querySelectorAll('.full-width-bg:not(.hero)');
 
   sections.forEach(section => {
@@ -178,7 +317,7 @@ window.addEventListener('scroll', () => {
 
       const startValue = -284;
       const endValue = 0;
-      const range = endValue - startValue; // NOTE: this is now positive (−30 - (−284) = 254)
+      const range = endValue - startValue;
 
       const normalizedPosition = 1 - Math.max(0, Math.min(1, elementPosition / windowHeight));
 
@@ -188,11 +327,6 @@ window.addEventListener('scroll', () => {
     }
   });
 });
-
-
-
-
-
 
 const counters = document.querySelectorAll(".counter");
 
