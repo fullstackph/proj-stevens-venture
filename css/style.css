@@ -34,6 +34,9 @@ body {
   background-color: #f4f4f4;
 }
 
+a {
+  text-decoration: unset;
+}
 a.btn {
   padding: 10px 30px;
   width: fit-content;
