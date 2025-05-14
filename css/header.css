@@ -119,7 +119,7 @@ header .button-group-wrapper a {
 
 @media (max-width: 1024px) {
   header .header-logo-wrapper img {
-    margin-top: 35px;
+    /* margin-top: 35px; */
     margin-left: 15px;
   }
 
@@ -132,7 +132,7 @@ header .button-group-wrapper a {
     position: relative;
     display: inline-block;
     margin: 0;
-    padding: 35px 15px 0 0;
+    padding: 35px 15px 35px 0;
     width: -webkit-fill-available;
     text-align: right;
   }
