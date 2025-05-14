@@ -727,7 +727,8 @@ section h2 span {
     margin: 0 auto 10px;
   }
 
-  .global-companies {
+  .global-companies,
+  .operate-successfully {
     padding: 64px 15px;
   }
 

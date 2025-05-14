@@ -52,12 +52,16 @@ header .header-menu-wrapper li {
   display: flex;
   align-items: center;
   list-style-type: none;
-  color: #fff;
+  color: #fff !important;
   font-size: 14px;
   line-height: 14px;
   font-weight: 400;
   transition: all ease-in-out.3s;
   cursor: pointer;
+}
+
+header .header-menu-wrapper li a {
+  color: var(--primary-color) !important;
 }
 header .header-menu-wrapper li:not(.has-child):hover a,
 header .header-menu-wrapper li.has-child:hover>a {
