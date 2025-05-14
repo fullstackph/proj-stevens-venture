@@ -12,10 +12,15 @@
   --tech-color: #57DDFF;
   --tech-bg-color: #73C2FF33;
   --auto-bg-color: #FFF62D33;
+  --inv-color: #1AE490;
+  --inv-bg-color: #42F7AC33;
+  --film-color: #FF5289;
+  --film-bg-color: #FF2D7033;
   --dark-gray: #1A1D1E;
-  --medium-blue: #6e97b4;
+  --medium-blue: #171b1f;
   --light-blue: #e0eaef;
-  --dark-gray: #000000B3;
+  --dark-gray-2: #000000B3;
+  --med-gray: #2f3334;
 }
 
 html {
