@@ -170,29 +170,7 @@ $(document).ready(function () {
   $('.js-link .inner-item').removeClass('active');
   $(this).closest('li').addClass('active');
   });
-
-  //header apply blur on click of burger
 });
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 document.addEventListener("DOMContentLoaded", function () {
   // HEADER DROPDOWN ON MOBILE
@@ -308,7 +286,6 @@ window.addEventListener('scroll', () => {
   }
 
   const sections = document.querySelectorAll('.full-width-bg:not(.hero)');
-
   sections.forEach(section => {
     const rect = section.getBoundingClientRect();
 
@@ -328,18 +305,53 @@ window.addEventListener('scroll', () => {
   });
 });
 
-const counters = document.querySelectorAll(".counter");
+  const counters = document.querySelectorAll(".counter");
+  const countersSection = document.querySelector(".map-block-counters");
+  let hasAnimated = false;
 
-counters.forEach((counter) => {
-  counter.innerText = "0";
-  const updateCounter = () => {
-    const target = +counter.getAttribute("data-target");
-    const count = +counter.innerText;
-    const increment = target / 4000;
-    if (count < target) {
-      counter.innerText = `${Math.ceil(count + increment)}`;
-      setTimeout(updateCounter, 1);
-    } else counter.innerText = target;
+  const duration = 3500; // total animation time
+  const frameRate = 40; // ms between updates
+  const steps = duration / frameRate;
+
+  const easeInOutSine = (t) => {
+    return -(Math.cos(Math.PI * t) - 1) / 2;
   };
+
+  const runCounter = (counter) => {
+    const target = +counter.getAttribute("data-target");
+  let step = 0;
+
+    const updateCounter = () => {
+      const progress = step / steps;
+  const easedProgress = easeInOutSine(progress);
+  const current = Math.round(target * easedProgress);
+  counter.innerText = current;
+
+  if (step < steps) {
+    step++;
+  setTimeout(updateCounter, frameRate);
+      } else {
+    counter.innerText = target;
+      }
+    };
+
   updateCounter();
-});
+  };
+
+  const observer = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting && !hasAnimated) {
+        counters.forEach(counter => runCounter(counter));
+        hasAnimated = true;
+        observer.unobserve(countersSection);
+      }
+    });
+  }, {
+    threshold: 0.3
+  });
+
+  if (countersSection) {
+    observer.observe(countersSection);
+  }
+
+

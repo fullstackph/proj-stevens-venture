@@ -51,7 +51,8 @@ footer .content-wrapper {
 }
 
 .logo-newsletter-wrapper .logo-img {
-    width: 214px;
+    /* width: 214px; */
+    width: fit-content;
     height: 24px;
 }
 
