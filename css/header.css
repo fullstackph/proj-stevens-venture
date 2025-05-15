@@ -154,18 +154,31 @@ header .button-group-wrapper a {
     margin-left: 15px;
   }
 
-  .header-logo-wrapper {
+  header .header-logo-wrapper {
     position: absolute;
     z-index: 9999;
   }
 
   .mobile-header {
     position: relative;
-    display: inline-block;
+    /* display: inline-block; */
+    height: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
     margin: 0;
-    padding: 35px 15px 35px 0;
+    padding: 7px 15px 7px 0;
     width: -webkit-fill-available;
     text-align: right;
+  }
+
+  #header #header-wrapper::before {
+    top: 0;
+    width: 100vw;
+  }
+
+  #header-wrapper {
+    padding: 0;
   }
 
   .header-menu-wrapper {
