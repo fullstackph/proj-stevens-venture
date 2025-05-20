@@ -169,6 +169,7 @@ header .button-group-wrapper a {
     margin: 0;
     padding: 7px 15px 7px 0;
     width: -webkit-fill-available;
+    width: -moz-available;
     text-align: right;
   }
 

@@ -11,5 +11,5 @@ async function loadHTML(id, file) {
   }
 }
 
-loadHTML('header', 'partials/header.html');
-loadHTML('footer', 'partials/footer.html');
+loadHTML('header', '/partials/header.html');
+loadHTML('footer', '/partials/footer.html');
