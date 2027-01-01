@@ -1,0 +1,5 @@
+# This old site is retired: every address goes to stevensventures.com.
+# The "!" makes the redirect win over the old files still in this repo.
+/about-us    https://stevensventures.com/about-us/  301!
+/about-us/*  https://stevensventures.com/about-us/  301!
+/*           https://stevensventures.com/           301!
